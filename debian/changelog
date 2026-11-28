@@ -1,3 +1,9 @@
+casacore-data (20261128-151504-1) resolute; urgency=medium
+
+  * New upstream measures data (20261128-151504), build for resolute
+
+ -- KERN packaging (KERN-6+ key) <packaging@kernsuite.info>  Sat, 28 Nov 2026 19:16:30 +0200
+
 casacore-data (20250826-160001-5) noble; urgency=medium
 
   * build for noble
